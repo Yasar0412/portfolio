@@ -9,7 +9,7 @@ export default function Projects() {
       <p className="section-label">Portfolio</p>
       <h2 className="section-title">Key Projects</h2>
       <p className="section-sub">
-        Delivered across consumer banking, telecom, HR, and IoT-connected vehicle tracking.
+        Enterprise applications and independent products across banking, telecom, education and personal finance.
       </p>
 
       <div className={styles.grid}>
@@ -22,6 +22,21 @@ export default function Projects() {
                 <span key={tech} className={styles.tag}>{tech}</span>
               ))}
             </div>
+            {project.links?.length > 0 && (
+              <div className={styles.links}>
+                {project.links.map((link) => (
+                  <a
+                    key={link.url}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.link}
+                  >
+                    {link.label} <span aria-hidden="true">↗</span>
+                  </a>
+                ))}
+              </div>
+            )}
           </div>
         ))}
       </div>
