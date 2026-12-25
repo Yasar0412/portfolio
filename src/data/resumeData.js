@@ -5,7 +5,7 @@ export const meta = {
   email: "yasarags@gmail.com",
   phone: "+91 9790615861",
   summary:
-    "Senior Frontend Engineer with 9+ years of experience designing and delivering enterprise web and mobile applications across Banking, Telecom and Fleet Management domains.",
+    "Senior Frontend Engineer with 10 years of experience building enterprise web and mobile applications across Banking, Telecom and Fleet Management domains, with a focus on scalable React and Angular frontends.",
   education: {
     degree: "B.E Computer Science & Engineering",
     college: "Adhiyamaan College of Engineering",
@@ -20,7 +20,7 @@ export const skills = [
   },
   {
     label: "Styling & UI",
-    tags: ["Bootstrap", "Angular Material", "Responsive Design", "Component Libraries"],
+    tags: ["Bootstrap", "Angular Material", "Tailwind CSS", "SCSS", "Responsive Design", "Reusable Component Libraries"],
   },
   {
     label: "State & Data",
@@ -28,11 +28,11 @@ export const skills = [
   },
   {
     label: "React Ecosystem",
-    tags: ["Hooks", "Custom Hooks", "React Router"],
+    tags: ["React Hooks", "Custom Hooks", "React Router"],
   },
   {
     label: "Tools & Backend",
-    tags: ["Git", "SVN", "Node.js", "MongoDB", "MySQL", "VS Code", "IntelliJ IDEA"],
+    tags: ["Git", "SVN", "Node.js", "PostgreSQL", "Neon", "Drizzle ORM", "MongoDB", "MySQL", "Vercel"],
   },
 ];
 
@@ -42,10 +42,10 @@ export const experience = [
     role: "Software Engineer III",
     period: "May 2023 – Present",
     bullets: [
-      "Developed scalable React applications for Loans, Auto, Cards and Help & Support modules.",
-      "Built reusable components using React Hooks, Context API and TypeScript.",
-      "Integrated GraphQL/REST APIs and improved maintainability through shared architecture.",
-      "Worked in Agile environment with peer reviews and sprint planning.",
+      "Developed enterprise React applications for consumer banking areas including Loans, Auto Finance, Cards and Help & Support.",
+      "Designed reusable React components and shared UI modules using React Hooks, Context API and TypeScript.",
+      "Delivered a Late Fee Nudge experience that proactively informed customers about late-fee charges, contributing to a reported 25% reduction in related customer service calls.",
+      "Contributed to a centralized servicing message center and integrated GraphQL/REST APIs across customer-facing experiences.",
     ],
   },
   {
@@ -53,9 +53,9 @@ export const experience = [
     role: "Consultant Technology",
     period: "Feb 2020 – May 2022",
     bullets: [
-      "Delivered BT Skill360 using React as the primary frontend developer.",
-      "Owned complete frontend implementation and reusable component design.",
-      "Created responsive UI and collaborated closely with UX and backend teams.",
+      "Delivered BT Skill360 using React as the primary frontend developer, owning frontend implementation and reusable component design.",
+      "Contributed to modernizing an AngularJS application by migrating frontend functionality to Angular.",
+      "Created responsive user interfaces and collaborated closely with UX and backend teams.",
     ],
   },
   {
@@ -72,7 +72,7 @@ export const experience = [
     role: "Frontend Developer",
     period: "Feb 2016 – Apr 2018",
     bullets: [
-      "Developed Angular/Ionic web and mobile applications.",
+      "Developed Angular and Ionic web and mobile applications.",
       "Published Android applications and maintained production releases.",
     ],
   },
@@ -113,6 +113,23 @@ export const projects = [
     name: "Driver App Kingstrack",
     desc: "Bus stop and student mapping application using GPS and Geo Zones for route management.",
     stack: ["Ionic", "Angular"],
+  },
+  {
+    name: "SchoolTrack TN",
+    desc: "A school visit and lead management PWA for managing school information, visit records, follow-ups and leads.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Drizzle ORM", "Neon PostgreSQL"],
+    links: [
+      { label: "GitHub", url: "https://github.com/Yasar0412/schooltrack-tn" },
+    ],
+  },
+  {
+    name: "Spendwise — Personal Finance Demo",
+    desc: "Interactive personal finance dashboard with transaction tracking, budgets, financial insights, loan and EMI tracking, net worth and savings goals. Public demo uses fictional data and browser storage.",
+    stack: ["HTML", "CSS", "JavaScript", "localStorage"],
+    links: [
+      { label: "Live Demo", url: "https://yasar0412.github.io/spendwise-demo/" },
+      { label: "Source Code", url: "https://github.com/Yasar0412/spendwise-demo" },
+    ],
   },
 ];
 
