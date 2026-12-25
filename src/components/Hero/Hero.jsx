@@ -3,9 +3,9 @@ import { meta } from "../../data/resumeData";
 import styles from "./Hero.module.css";
 
 const STATS = [
-  ["9+", "Years Experience"],
-  ["4",  "Companies"],
-  ["7",  "Key Projects"],
+  ["10+", "Years Experience"],
+  ["4", "Companies"],
+  ["9", "Key Projects"],
 ];
 
 export default function Hero() {
