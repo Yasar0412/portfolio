@@ -9,7 +9,7 @@ export default function Experience() {
       <p className="section-label">Career</p>
       <h2 className="section-title">Experience</h2>
       <p className="section-sub">
-        9+ years across global enterprises and consulting engagements.
+        10 years of frontend engineering across enterprise products and consulting engagements.
       </p>
 
       <div className={styles.list}>
